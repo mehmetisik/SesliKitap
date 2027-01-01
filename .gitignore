@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+/Program/
+android/cikti/
+*.exe
+*.apk
+*.skitap
+*.mp3
+# imza anahtari ve parolasi
+*.keystore
+*.jks
+*.pfx
+*parola*.txt
+*.log
+Thumbs.db
+desktop.ini

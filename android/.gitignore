@@ -1,0 +1,5 @@
+cikti/
+*.apk
+*.keystore
+anahtar-parola.txt
+__pycache__/
