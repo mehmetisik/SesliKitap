@@ -25,6 +25,10 @@ PDF kitabı doğal Türkçe sesle okur, okunan cümleyi sayfada boyar, kalınan 
 - `.venv\Scripts\python test\test.py metin|arayuz|tarama|yeni|sesli|ses`: ekransız ve sessiz. Altı grup aynı anda çalışabilir (hafif). `ses` internete bağlanır, yalnız uydurma metin gönderir. Derlemeyi testlerle aynı anda çalıştırmayın.
 - Derlenen exe'yi sınama: `SesliKitap.exe --dene <pdf> <sonuç.txt>` (`QT_QPA_PLATFORM=offscreen`, `SESLIKITAP_VERI` geçici klasör). PDF'in ilk parçalarını ses servisine gönderir.
 
+## GitHub
+- Depo herkese açık: github.com/mehmetisik/SesliKitap. Göndermeden önce kişisel bilgi ve parola taraması yapın; imza anahtarı hiçbir zaman gitmez.
+- Yeni sürüm: exe ve apk `gh release create` ile eklenir, README'deki dosya adları güncellenir.
+
 ## Bilinen tuzaklar
 - Düzeltme yalnız ses servisine giden parçaya uygulanır (`_iste`, `mp3_baslat`); `kitap.parcalar` ve sayfa değişmez. Kurallar değişince `duzeltme_no` artar, eski sesler kullanılmaz.
 - Uyku süresi yalnız ses çalarken işler. Kısılan ses `duraklat` içinde geri açılır (`_ses_geri`).

@@ -4,6 +4,13 @@ PDF kitapları doğal Türkçe sesle okuyan Windows programı ve Android uygulam
 
 ![Bilgisayarda okuma](resimler/bilgisayar.png)
 
+## İndir
+
+**[Son sürümü indir](https://github.com/mehmetisik/SesliKitap/releases/latest)**
+
+- **Windows 10 / 11:** `SesliKitap-1.4.exe`. Kurulum yok, çift tıklayınca açılır. Program imzasız olduğu için Windows ilk açılışta uyarı gösterebilir.
+- **Android 6 ve üstü:** `SesliKitap-Android-1.6.apk`. Kurarken "bilinmeyen kaynaklar" izni istenir; kurulumdan sonra kapatabilirsiniz.
+
 ## Bilgisayarda
 
 - PDF'i **Emel** veya **Ahmet** sesiyle okur, okunan cümleyi sayfada boyar, kaldığınız yeri hatırlar.
